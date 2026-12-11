@@ -1,6 +1,7 @@
 {
   "domain": "wayfare",
   "name": "Wayfare",
+  "categories": ["vehicles_transport", "productivity_information"],
   "codeowners": ["@jelmer"],
   "config_flow": true,
   "documentation": "https://github.com/jelmer/homeassistant-wayfare",
@@ -8,5 +9,5 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/jelmer/homeassistant-wayfare/issues",
   "requirements": [],
-  "version": "0.2.0"
+  "version": "0.2.1"
 }
