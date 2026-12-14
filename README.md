@@ -121,12 +121,14 @@ Days until the next trip, as a template sensor:
 
 ## Installation
 
-### HACS
+### Marketplace or HACS
 
-1. Add this repository as a custom repository in HACS, with the category
-   "Integration"
-2. Install "Wayfare"
+1. Open Marketplace or HACS and search for "Wayfare"
+2. Install the integration
 3. Restart Home Assistant
+
+If it does not show up, add this repository as a custom repository in HACS
+with the category "Integration" first.
 
 ### Manual
 
